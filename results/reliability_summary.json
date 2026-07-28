@@ -1,0 +1,39 @@
+{
+  "project": "RadeonSort",
+  "backend": "AMD ROCm / Genesis amdgpu",
+  "seed": 20260728,
+  "trials_per_object": 10,
+  "position_jitter_m": 0.025,
+  "max_retries": 2,
+  "total_trials": 30,
+  "first_attempt_success_rate": 0.8667,
+  "final_success_rate": 0.9667,
+  "average_retries": 0.2,
+  "average_seconds": 18.59,
+  "per_object": {
+    "011_banana": {
+      "label": "banana",
+      "trials": 10,
+      "first_attempt_success_rate": 1.0,
+      "final_success_rate": 1.0,
+      "average_retries": 0.0,
+      "average_seconds": 15.144
+    },
+    "014_lemon": {
+      "label": "lemon",
+      "trials": 10,
+      "first_attempt_success_rate": 0.7,
+      "final_success_rate": 1.0,
+      "average_retries": 0.4,
+      "average_seconds": 22.827
+    },
+    "018_plum": {
+      "label": "plum",
+      "trials": 10,
+      "first_attempt_success_rate": 0.9,
+      "final_success_rate": 0.9,
+      "average_retries": 0.2,
+      "average_seconds": 17.8
+    }
+  }
+}

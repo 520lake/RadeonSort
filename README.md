@@ -6,6 +6,10 @@ RadeonSort 是一个运行在 AMD Radeon GPU 与 ROCm 上的 Physical AI
 机械臂项目。系统将香蕉、柠檬和李子分拣到不同料箱，并在抓取失败时
 自动检测、调整策略和重试，而不是直接终止任务。
 
+[▶ 查看 28 秒演示视频](docs/radeon_sort_demo.mp4)
+
+![RadeonSort 多类别机械臂分拣与实时信息面板](docs/panel_contact_sheet.jpg)
+
 ## 为什么做这个项目
 
 小型仓储中的物体形状、摩擦力与初始位置存在变化。只展示一次成功抓取
@@ -47,6 +51,10 @@ RadeonSort 是一个运行在 AMD Radeon GPU 与 ROCm 上的 Physical AI
 在相同 10 次柠檬困难组中，高摩擦软指尖方案将最终成功率从
 `80%` 提升至 `100%`。完整 30 次测试相较旧版从 `93.33%`
 提升到 `96.67%`。
+
+原始评测数据位于
+[`results/reliability_summary.json`](results/reliability_summary.json) 和
+[`results/reliability_trials.csv`](results/reliability_trials.csv)。
 
 ## 系统流程
 
@@ -148,6 +156,9 @@ radeon-sort/
 ├── evaluate_reliability.py  # 随机化批量可靠性评测
 ├── video_contact_sheet.py   # 失败录像诊断工具
 ├── bootstrap_cloud.sh       # 云实例环境恢复
+├── patches/                 # 官方参考场景的最小兼容补丁
+├── docs/                    # 演示视频与面板预览
+├── results/                 # 可复现的评测结果
 └── README.md
 ```
 
