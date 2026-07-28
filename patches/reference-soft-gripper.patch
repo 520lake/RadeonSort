@@ -1,0 +1,20 @@
+diff --git a/franka_fruit_pick/build_scene.py b/franka_fruit_pick/build_scene.py
+--- a/franka_fruit_pick/build_scene.py
++++ b/franka_fruit_pick/build_scene.py
+@@ -189,6 +189,7 @@ def build_scene(
+     add_video_cam: bool = False,
+     draw_world_frame: bool = False,
+     scene_dr: "SceneDomainRandomizationConfig | None" = None,
++    robot_mjcf_path: "str | Path | None" = None,
+ ) -> SceneBundle:
+     assets = _ensure_assets()
+     ycb_assets = get_ycb_assets()
+@@ -248,7 +249,7 @@ def build_scene(
++
+     franka = scene.add_entity(
+         gs.morphs.MJCF(
+-            file=str(assets / "robots" / "franka" / "panda.xml"),
++            file=str(robot_mjcf_path or (assets / "robots" / "franka" / "panda.xml")),
+             pos=FRANKA_POS,
+             euler=FRANKA_EULER,
+         ),
